@@ -1,0 +1,6 @@
+{
+  "name": "Shipyard",
+  "description": "Sign in with GitHub and trigger GitHub Actions workflows through a conversational CI/CD agent with guided step-by-step elicitation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
